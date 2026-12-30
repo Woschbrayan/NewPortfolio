@@ -1,40 +1,14 @@
-# Portfólio de Brayan Wosch  
+# Portfolio of Brayan Wosch
 
-Este é o meu portfólio profissional, desenvolvido para apresentar minhas habilidades, experiências e projetos no mundo do desenvolvimento web e de sistemas.
+Landing page of my portfolio. This repository holds only this description: it has no source code.
 
-## Tecnologias Utilizadas  
+## Where to look
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="50">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50">
+| Project | What it shows |
+|---|---|
+| [painel-wpp](https://github.com/Woschbrayan/painel-wpp) | Laravel panel to manage WhatsApp connections |
+| [fullstack-project](https://github.com/Woschbrayan/fullstack-project) | Video library with Fastify, Prisma and Vue |
+| [GestaoDominios](https://github.com/Woschbrayan/GestaoDominios) | Domain management |
+| [laravel-portfolio](https://github.com/Woschbrayan/laravel-portfolio) | Source code of an earlier version of the portfolio |
 
-O portfólio foi construído utilizando **HTML, CSS, JavaScript, Bootstrap e PHP**, garantindo um design responsivo e moderno.  
-
----
-
-## Recursos  
-
- **Interface moderna e responsiva** 📱  
- **Efeitos e animações para melhor experiência** ✨  
- **Seção de projetos interativa** 🖥️  
- **Formulário de contato funcional** 📩  
- **Layout otimizado com CSS Grid e Flexbox** 🎨  
-
----
-
-## Como Acessar  
-
-Você pode visualizar meu portfólio acessando:  
-🔗 **[brayanwosch.com.br](https://brayanwosch.com.br/)**  
-
-Caso queira rodá-lo localmente, siga os passos abaixo:
-
----
-
-## Como Executar  
-
-1. Faça o clone do repositório:  
-   ```bash
-   git clone https://github.com/seuusuario/seu-repositorio.git
+The [profile page](https://github.com/Woschbrayan) has the full overview.
